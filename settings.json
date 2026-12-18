@@ -6,8 +6,8 @@
     "type": "offline"
   },
   "server": {
-    "ip": "62.141.62.27",
-    "port": 9105,
+    "ip": "vespersmp.play.hosting",
+    "port": 25565,
     "version": "1.20.1",
     "try-creative": false
   },
