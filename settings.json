@@ -1,13 +1,13 @@
 {
   "name": "AFK Bot",
   "bot-account": {
-    "username": "KillSmp",
+    "username": "VesperSMP",
     "password": "3ZoBzo6767SixSEvEEn@",
     "type": "offline"
   },
   "server": {
-    "ip": "135.148.171.105",
-    "port": 11092,
+    "ip": "62.141.62.27",
+    "port": 9105,
     "version": "1.20.1",
     "try-creative": false
   },
